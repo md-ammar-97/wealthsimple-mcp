@@ -349,5 +349,20 @@
     "delivery": {
       "mode": "mcp"
     }
+  },
+  {
+    "run_id": "run-20261207T214235Z-5e8a70",
+    "input_hash": "sha256:c5e1af175fc7",
+    "period_key": "wealthsimple-2026-W50",
+    "delivery_key": "wealthsimple-2026-W50-email-send",
+    "status": "success",
+    "started_at": "2026-12-07T21:42:35.153480+00:00",
+    "completed_at": "2026-12-07T21:42:43.801463+00:00",
+    "reviews_ingested": 74,
+    "themes_in_note": 3,
+    "note_word_count": 161,
+    "delivery": {
+      "mode": "mcp"
+    }
   }
 ]
